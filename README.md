@@ -4,6 +4,13 @@ A coding style guide for AI coding agents: general principles for any language, 
 
 Start with [the rules in one screen](skills/coding-style/SKILL.md#the-rules-in-one-screen).
 
+## Workflows
+
+Two commands take a change from ticket to merge-ready PR, following the guide and pausing for your approval at each checkpoint:
+
+- `/coding-style:implement-feature <ticket>`: analyze, plan with you, build, verify, commit, open the PR and handle review comments.
+- `/coding-style:fix-bug <ticket>`: gather evidence, reproduce, fix, verify, commit, open the PR and handle review comments.
+
 ## Install
 
 In Claude Code:
