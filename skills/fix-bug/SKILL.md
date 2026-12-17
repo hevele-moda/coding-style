@@ -52,7 +52,7 @@ Review the diff against the coding-style guides, then commit and push.
 
 ## 6. Open the PR (gate)
 
-Ask the user to review the commit. Once they approve, open the PR. The description's sentence names the cause and the fix.
+Ask the user to review the commit. Once they approve, open the PR. The description says in plain words what caused the bug and how the PR fixes it.
 
 ## 7. Handle review comments
 

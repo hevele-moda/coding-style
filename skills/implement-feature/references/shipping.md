@@ -18,7 +18,12 @@ Shared by `implement-feature` and `fix-bug`. Each step that says "ask" waits for
 Ask the user to review the pushed commit first. Open the PR only after they approve.
 
 - Target the repo's default branch, and use its PR template if it has one.
-- **Description:** one sentence, then a few short bullets. No headings, no essay. Look at recent merged PRs for tone.
+- **Description:** short, simple and plain. People skip long text and sentences they have to reread.
+  - Two or three short sentences: what was wrong or missing, and what the PR does.
+  - Bullets are welcome when the change has several parts, because they are easy to scan. Skip them when one or two sentences say it all.
+  - Everyday words, one idea per sentence. No headings, no jargon, no implementation detail the diff already shows.
+  - A reader should get it in ten seconds. If it runs longer, cut.
+  - Link the ticket and any related PRs. Don't copy the length of old merged PRs.
 - Changes across several repos get one PR each, linked to each other.
 
 ### Screenshots (UI changes)
@@ -40,7 +45,7 @@ Embed each image in the description as `![Label](https://github.com/OWNER/REPO/b
 
 ## Watch the review
 
-Bots like Copilot and Bugbot review on their own, usually within a few minutes of each push. Don't request reviews unless the repo needs it.
+Bots like Copilot and Bugbot review on their own, usually within a few minutes of each push. Don't request a review after a push.
 
 List the review threads:
 
@@ -69,7 +74,12 @@ For each unresolved thread:
 
 When a comment needs a decision from the user, ask before changing anything. If a CI check fails, fix that too.
 
-Check every few minutes. Use a background monitor or a scheduled wake-up if you have one, so the session is not blocked. You are done when no thread is unresolved, the bots have reviewed the latest commit, and CI passes.
+**No push, no automatic review.** If you resolved threads with replies only and pushed no code, the bots won't look again. Request a new review yourself:
+
+- Copilot: `gh pr edit NUMBER --add-reviewer "@copilot"`
+- Bugbot: comment `bugbot run` on the PR.
+
+Check every few minutes. Use a background monitor or a scheduled wake-up if you have one, so the session is not blocked. You are done when no thread is unresolved, the bots have reviewed the latest commit or the review you requested, and CI passes.
 
 ## Merge and verify
 

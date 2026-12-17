@@ -87,6 +87,14 @@ Never:
 
 The test: if you delete the comment and rename something, is the code still clear? Then rename.
 
+### Docs and links
+
+In READMEs, docs, plans and PR descriptions, link what you mention instead of naming it bare.
+
+- Link every ticket, PR, issue, doc, dashboard and CI run, such as [ABC-123](https://example.atlassian.net/browse/ABC-123), not `ABC-123`.
+- Link files and code. Use a relative link inside the repo, and a full URL to another repo.
+- Link once per mention, on the words a reader would click, such as "the [retry job](...)", not "click [here](...)".
+
 ## 1.4 Simplicity and size
 
 The goal is the smallest amount of code that is obviously correct.
@@ -231,6 +239,7 @@ Tests describe what a user or a caller can observe. They must keep passing when 
 - [ ] Each new file and function has one job, and its name says it.
 - [ ] Dependencies point downward. Pure logic has no I/O.
 - [ ] No comment explains what the code does. No commented-out code.
+- [ ] Tickets, PRs, files and docs mentioned in docs, plans and PR descriptions are links.
 - [ ] No duplicated branching that could be a lookup table or shared function.
 - [ ] Nothing hand-rolled that a common library already provides.
 - [ ] No loops where a collection method or library helper would do.

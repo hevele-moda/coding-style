@@ -39,4 +39,5 @@ Read the files that apply before you start, not after.
 10. Keep pure logic apart from side effects. Push side effects to the edges.
 11. Test behavior through the public surface. Mock only at the system boundary.
 12. Do not build for needs you do not have yet (YAGNI).
-13. Leave every file you touch a little better than you found it.
+13. Link what you mention in docs, plans and PR descriptions: tickets, PRs, files, runs.
+14. Leave every file you touch a little better than you found it.

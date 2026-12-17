@@ -31,11 +31,12 @@ People don't read long documents. Keep the plan as short as you can, and make it
 - Bullets of one or two lines, no paragraph over three lines.
 - Plain words. Explain any term a newcomer would not know.
 - Link files rather than pasting code. Add a snippet only where it shows an interface faster than words.
+- Link the ticket, the files, and any docs or PRs you mention, so the user can click through.
 
 Use this outline, and drop any section that would be empty:
 
 ```markdown
-# <TICKET>: <title>
+# [<TICKET>](ticket link): <title>
 
 ## Goal
 One or two sentences: what changes for whom.
